@@ -1,0 +1,84 @@
+/* ANARGYA COLOR PALETTE */
+:root {
+  --anargya-green: #29D970;
+  --anargya-black: #000000;
+  --anargya-dark-green: #1B563B;
+  --anargya-red: #EB413F;
+  --anargya-dark-gray: #1C1C1C;
+  --anargya-white: #FFFFFF;
+  
+  /* Semantic Colors */
+  --bg: var(--anargya-black);
+  --bg-secondary: var(--anargya-dark-gray);
+  --text: var(--anargya-white);
+  --text-muted: rgba(255, 255, 255, 0.7);
+  --primary: var(--anargya-green);
+  --accent: var(--anargya-red);
+  --card-bg: rgba(28, 28, 28, 0.6);
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Work Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* Codec Cold Font - untuk heading (akan menggunakan font yang mirip) */
+@font-face {
+  font-family: 'Codec Cold';
+  src: url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', 'Work Sans', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--anargya-dark-green);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+.app::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(41, 217, 112, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(235, 65, 63, 0.03) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app > * {
+  position: relative;
+  z-index: 1;
+}
+
